@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, Tahoma, sans-serif;
+    background-color: #f6c9e0;
+    color: #151414;
+    margin: 25px;
+    line-height: 1.7;
+}
+
+h1 {
+    color: #935086;
+}
+
+h2, h3 {
+    color: #cb5c9f;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #cd90ab;
+    color: rgb(246, 197, 197);
+    border: none;
+    padding: 8px 15px;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #da70a7;
+}
+
+table {
+    background-color: rgb(221, 134, 161);
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #dbeafe;
+}
+
+th, td {
+    padding: 8px 12px;
+}
+
+#welcomeText {
+    font-weight: bold;
+    color: #0f766e;
+}
+#welcomeBtn {
+  background-color: #373665;
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#welcomeBtn:hover {
+  opacity: 0.9;
+}
+
+#welcomeMsg {
+  font-weight: bold;
+  margin-top: 10px;
+}
